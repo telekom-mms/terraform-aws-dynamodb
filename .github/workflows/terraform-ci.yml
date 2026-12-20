@@ -12,6 +12,6 @@ env:
 jobs:
   call-terraform-ci:
     if: github.repository != '$TEMPLATE_REPOSITORY'
-    uses: telekom-mms/.github/.github/workflows/terraform-ci.yml@main
+    uses: telekom-mms/.github/.github/workflows/terraform-ci.yml@caaf38cff53addf0d410adf737b243b785baaaea # main
     with:
       working-directory: examples/dynamodb-basic
