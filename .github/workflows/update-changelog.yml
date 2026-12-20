@@ -12,6 +12,6 @@ env:
 jobs:
   call-update-changelog:
     if: github.repository != '$TEMPLATE_REPOSITORY'
-    uses: telekom-mms/.github/.github/workflows/update-changelog.yml@main
+    uses: telekom-mms/.github/.github/workflows/update-changelog.yml@caaf38cff53addf0d410adf737b243b785baaaea # main
     secrets:
       token: ${{ secrets.GITHUB_TOKEN }}
